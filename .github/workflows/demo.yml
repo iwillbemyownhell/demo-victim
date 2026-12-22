@@ -6,6 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: iwillbemyownhell/demo-action@v1
+      - uses: iwillbemyownhell/demo-action@0f52b7eddff69f9789da0c64a33fc74f3fa35d05 # v1 (honest)
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
